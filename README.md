@@ -1,9 +1,9 @@
 - ## 👋 Hi, I’m Simphiwe Rudolph Ngwenya
-- 👀 I’m interested in **Data Science | Data Analyst | Full Stack Developer**
-- 🌱 I’m currently learning BSc in Mathematics and Applied Mathematics 
+- 👀 I’m interested in **Junior Data Analyst | Graduate in Training**
+- 🌱 I recently completed BSc in Mathematics and Applied Mathematics (awaiting formal completion letter) 
 - 💞️ I’m looking to collaborate on a project either individually or as a team player 
-- 📫 How to reach me, you can contact me on 0608201991 both phone call and WhatsApp | Email: simphiwengwenya66@gmail.com
-- 😄 Pronouns: Philomath & Math Wizard
+- 📫 How to reach me, you can contact me on 0608201991 for phone call and WhatsApp 0791868246 | Email: simphiwengwenya66@gmail.com
+- 😄 Pronouns: PhilomathTech & Math Wizard
 - ⚡ Fun fact: **If you think Politics are difficult you should try academia**
 
 <!---
